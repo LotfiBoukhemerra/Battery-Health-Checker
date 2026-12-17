@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A styled settings tile with icon, title, subtitle,
 /// and optional trailing widget (switch, chevron, etc).

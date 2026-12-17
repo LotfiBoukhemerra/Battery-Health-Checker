@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A styled info row used in battery info cards.
 /// Shows an icon, label, and value.

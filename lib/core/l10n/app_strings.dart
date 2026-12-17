@@ -1,12 +1,9 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import '../constants/app_constants.dart';
 
 /// Lightweight localization system supporting EN, AR, ES.
-///
-/// Uses a simple map-based approach instead of the
-/// heavyweight `easy_localization` package.
 class AppStrings {
   AppStrings._();
 

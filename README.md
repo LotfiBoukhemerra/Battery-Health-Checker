@@ -13,6 +13,7 @@
   <a href="https://dart.dev"><img src="https://img.shields.io/badge/Dart-3.11-0175C2?logo=dart" alt="Dart" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-GPL--3.0--only-3da639" alt="License" /></a>
   <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker/releases"><img src="https://img.shields.io/github/v/release/LotfiBoukhemerra/Battery-Health-Checker?label=Download" alt="Release" /></a>
+  <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker/releases"><img src="https://img.shields.io/github/downloads/LotfiBoukhemerra/Battery-Health-Checker/total?label=Downloads&logo=github" alt="Total GitHub downloads" /></a>
   <!-- <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker/stargazers" title="Star"><img src="https://img.shields.io/github/stars/LotfiBoukhemerra/Battery-Health-Checker" alt="GitHub Stars" /></a>
   <a href="https://github.com/LotfiBoukhemerra/Battery-Health-Checker/network/members" title="Fork"><img src="https://img.shields.io/github/forks/LotfiBoukhemerra/Battery-Health-Checker" alt="GitHub Forks" /></a> -->
  
@@ -23,27 +24,27 @@
 </div>
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---------|-------------|
-| 🎨 **New UI** | A beautiful, modern user interface with smooth animations and intuitive navigation. |
-| 🔋 **Real-time Monitoring** | Live battery level, charging state, and health percentage |
-| 📊 **Health Analysis** | Design vs. full-charge capacity comparison with color-coded status |
-| 🔔 **Smart Alerts** | Configurable low/high battery notifications via Windows toast |
-| 🖥️ **System Tray** | Minimize to tray to keep monitoring in the background |
-| 🚀 **Start with Windows** | Auto-launch at login via the Windows Registry |
-| 🌍 **Multi-language** | English, Arabic, and Spanish |
-| 🎨 **Themes** | Light, dark, and system-follow modes |
-| 🔄 **Auto-update Check** | Checks GitHub Releases for new versions on startup |
+|   **New UI** | A beautiful, modern user interface with smooth animations and intuitive navigation. |
+|   **Real-time Monitoring** | Live battery level, charging state, and health percentage |
+|   **Health Analysis** | Design vs. full-charge capacity comparison with color-coded status |
+|   **Smart Alerts** | Configurable low/high battery notifications via Windows toast |
+|   **System Tray** | Minimize to tray to keep monitoring in the background |
+|   **Start with Windows** | Auto-launch at login via the Windows Registry |
+|   **Multi-language** | English, Arabic, and Spanish |
+|   **Themes** | Light, dark, and system-follow modes |
+|   **Auto-update Check** | Checks GitHub Releases for new versions on startup |
 
-## 📸 Screenshots
+## Screenshots
 
 
 ![Screenshot](./screenshots/Screenshot_1.png)
 
 
-## 🏗️ Architecture
+## Architecture
 
 The project follows a **clean architecture** pattern with clear separation of concerns:
 
@@ -79,7 +80,7 @@ lib/
 - **Window Management**: Dynamic window height (70% of screen height, clamped to 600 px) adapts to different displays and DPI scaling.
 - **Background Optimization**: Animations are paused via `TickerMode` when the window is minimized or hidden to reduce CPU usage.
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 
@@ -154,13 +155,13 @@ flutter pub get
 flutter run -d windows
 ```
 
-## 🧪 Running Tests
+## Running Tests
 
 ```bash
 flutter test
 ```
 
-## 📦 Dependencies
+## Dependencies
 
 | Package | Purpose |
 |---------|---------|
@@ -175,7 +176,7 @@ flutter test
 | [`http`](https://pub.dev/packages/http) | GitHub Releases API for update checking |
 | [`intl`](https://pub.dev/packages/intl) | Internationalization utilities |
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Here's how to get started:
 
@@ -192,18 +193,18 @@ Contributions are welcome! Here's how to get started:
 - Add documentation comments to all public APIs
 - Run `flutter analyze` before submitting
 
-## 💖 Support the Project
+## Support the Project
 
 If this app helps you, consider supporting its development:
 
 | Platform | Link |
 |----------|------|
-| 💳 **PayPal** | [paypal.me/LotfiBoukhemerra](https://www.paypal.com/paypalme/LotfiBoukhemerra) |
-| ☕ **Ko-fi** | [ko-fi.com/lotfibkmr](https://ko-fi.com/lotfibkmr) |
+|   **PayPal** | [paypal.me/LotfiBoukhemerra](https://www.paypal.com/paypalme/LotfiBoukhemerra) |
+|   **Ko-fi** | [ko-fi.com/lotfibkmr](https://ko-fi.com/lotfibkmr) |
 
-Every contribution — no matter how small — helps keep this project alive and growing. Thank you! 🙏
+Every contribution — no matter how small — helps keep this project alive and growing. Thank you!
 
-## 📄 License
+## License
 
 Battery Health Checker - Check your battery health
 Copyright (c) 2025 Lotfi Boukhemerra
